@@ -1,0 +1,4 @@
+# Lo que generan Eclipse y el compilador
+target/
+bin/
+.settings/
